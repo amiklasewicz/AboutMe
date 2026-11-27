@@ -3,6 +3,7 @@
 ## Table of Contents
 - [About Me](#about-me)
 - [Professional Experience](#professional-experience)
+  - [Velliv](#velliv)
   - [MostlyAi](#mostlyai)
   - [Jeppesen (A Boeing Company)](#jeppesen-a-boeing-company)
   - [Pegasystems](#pegasystems)
@@ -22,6 +23,42 @@
 I am a Senior QA Automation Engineer with extensive experience in leading QA teams and building automation solutions across various industries. My expertise includes designing and implementing automated test strategies, ensuring software quality, and promoting a culture of continuous improvement within QA teams.
 
 ## Professional Experience
+
+### **Velliv**
+- **Role:** Senior Test Automation Engineer
+- **Project:** Automation framework for the insurance company's external partner integrations, supporting the API migration project to a new technology stack.
+
+### Responsibilities:
+
+   #### Automation Framework Design
+   - Defined the requirements for the automation framework, designed the architecture and developed automation for API endpoints.
+   - The new framework made the tests up to 3 times faster in general, and up to 6 times faster for parts of the regression suite.
+
+   #### Stable Test Data
+   - Created stable and reusable test data solutions for highly complex endpoint schemas.
+
+   #### CI/CD Integration & Reliability
+   - Integrated the tests with CI/CD pipelines and kept them reliable across various environments.
+   - Worked closely with development and DevOps teams to align automation with the product architecture.
+
+   #### Automation Across the Company
+   - Led the implementation of automation within the company and wrote standards and documentation.
+   - Passed the knowledge and best practices on to other departments.
+
+   #### Desktop UI Automation
+   - Built a desktop UI automation framework in UFT Developer, with a tool that collects selectors automatically.
+   - Improved the stability of the existing UI test stack.
+
+### Tech Stack:
+   - **Programming Languages:** C#, SQL
+   - **Test Frameworks & Tools:** xUnit, UFT Developer
+   - **Cloud:** AWS
+   - **Version Control:** GitHub
+   - **Development Environment:** Visual Studio Code
+   - **API Testing & Documentation:** Postman
+   - **Project Management:** Jira
+
+---
 
 ### **MostlyAi**
 - **Role:** Senior Test Automation Engineer
