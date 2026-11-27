@@ -32,7 +32,6 @@ I am a Senior QA Automation Engineer with extensive experience in leading QA tea
 
    #### Automation Framework Design
    - Defined the requirements for the automation framework, designed the architecture and developed automation for API endpoints.
-   - The new framework made the tests up to 3 times faster in general, and up to 6 times faster for parts of the regression suite.
 
    #### Stable Test Data
    - Created stable and reusable test data solutions for highly complex endpoint schemas.
@@ -47,6 +46,7 @@ I am a Senior QA Automation Engineer with extensive experience in leading QA tea
 
    #### Desktop UI Automation
    - Built a desktop UI automation framework in UFT Developer, with a tool that collects selectors automatically.
+   - The new UI framework made the UI tests up to 3 times faster in general, and up to 6 times faster for parts of the regression suite.
    - Improved the stability of the existing UI test stack.
 
 ### Tech Stack:
