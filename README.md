@@ -97,6 +97,7 @@ I have tested AI/ML products since 2022 and use AI agents in my daily work. Thro
    #### Automation Framework
    - Designed and built the test automation framework, then led the QA engineers who developed it further.
    - Automated 95% of the identified regression test cases across UI, API and the Python client.
+   - This helped the team move from one release a week to several releases a week.
    - Wrote new automated tests across the UI, API and other test layers.
 
    #### AI/ML Testing
