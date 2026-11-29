@@ -31,7 +31,7 @@ This page is the full version of my CV, with more detail about each role and pro
 ## About Me
 I am a test automation architect and Quality Assurance (QA) lead with over 12 years in test automation, automation architecture and team leadership, including three years as Head of QA.
 
-I have built test automation frameworks from scratch at several companies, for web, desktop, mobile and API applications in C#, TypeScript and Python, and they stayed in use for years. My work has helped teams reach 95% regression automation coverage, run UI tests up to 6x faster and cut test data retrieval from 20 minutes to 30 seconds.
+I have built test automation frameworks from scratch at several companies, for web, desktop, mobile and API applications in C#, TypeScript and Python, and they stayed in use for years. My work has helped teams reach 95% regression automation coverage and release several times a week instead of once, run UI tests up to 6x faster and cut test data retrieval from 20 minutes to 30 seconds.
 
 I have tested AI/ML products since 2022 and use AI agents in my daily work. Through Shootio, an app I co-created, I trained and evaluated a computer vision model and built its cloud backend. I have also supported FDA, BSI, ISO 27001 and SOC 2 audits.
 
