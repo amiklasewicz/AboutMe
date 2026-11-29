@@ -1,380 +1,409 @@
-# Senior QA Automation Engineer - Portfolio
+# Artur Mikłasewicz – Test Automation Architect | Senior SDET | Quality Engineering Lead
+
+Jelenia Góra, Poland · Remote only, B2B contract
+[LinkedIn](https://www.linkedin.com/in/amiklasewicz/) · Articles on dev.to: [7 sins of modern QA](https://dev.to/amiklasewicz/7-sins-of-modern-qa-3a0k), [The end is near](https://dev.to/amiklasewicz/the-end-is-near-the-end-of-the-failed-project-again-2p5b), [Dear recruiter, dear candidate](https://dev.to/amiklasewicz/dear-recruiter-dear-candidate-4ldc)
+
+This page is the full version of my CV, with more detail about each role and project.
 
 ## Table of Contents
 - [About Me](#about-me)
+- [Skills](#skills)
 - [Professional Experience](#professional-experience)
   - [Velliv](#velliv)
-  - [MostlyAi](#mostlyai)
-  - [Jeppesen (A Boeing Company)](#jeppesen-a-boeing-company)
+  - [Mostly.ai](#mostlyai)
+  - [Jeppesen (a Boeing Company)](#jeppesen-a-boeing-company)
   - [Pegasystems](#pegasystems)
   - [Intive](#intive)
   - [3Shape](#3shape)
-    - [Software Test Engineer](#role-software-test-engineer)
     - [Software Test Leader](#role-software-test-leader)
+    - [Software Test Engineer](#role-software-test-engineer)
   - [Softbay](#softbay)
     - [Hospital Registration System](#project-hospital-registration-system)
     - [Medical Employee Management Portal (e-zdrowie)](#project-medical-employee-management-portal-e-zdrowie)
     - [Hospital Information System (HIS) Adjustment](#project-hospital-information-system-his-adjustment)
     - [Cloud Storage System for Medical Documentation](#project-cloud-storage-system-for-medical-documentation)
+- [Project: Shootio](#project-shootio)
+- [Education and Certificates](#education-and-certificates)
+- [Languages](#languages)
 
 ---
 
 ## About Me
-I am a Senior QA Automation Engineer with extensive experience in leading QA teams and building automation solutions across various industries. My expertise includes designing and implementing automated test strategies, ensuring software quality, and promoting a culture of continuous improvement within QA teams.
+I am a Quality Assurance (QA) engineer with over 12 years in test automation, automation architecture and team leadership, including three years as Head of QA.
+
+I have built test automation frameworks from scratch at several companies, for web, desktop, mobile and API applications in C#, TypeScript and Python, and they stayed in use for years. My work has helped teams reach 95% regression automation coverage, run UI tests up to 6x faster and cut test data retrieval from 20 minutes to 30 seconds.
+
+I have tested AI/ML products since 2022 and use AI agents in my daily work. Through Shootio, an app I co-created, I trained and evaluated a computer vision model and built its cloud backend. I have also supported FDA, BSI, ISO 27001 and SOC 2 audits.
+
+## Skills
+- **Languages:** C#, TypeScript, Python, JavaScript, SQL, Java, Dart
+- **Automation:** Playwright, Pytest, xUnit, Selenium, TestCafe, UFT Developer, Appium, WebdriverIO, SpecFlow, Tosca
+- **API and quality:** REST, Pact, Postman, JMeter, OWASP ZAP, Burp Suite, accessibility, BDD, test data management, shift-left
+- **Cloud and CI/CD:** AWS, Azure, GCP, Docker, Kubernetes, GitHub Actions, GitLab CI, Jenkins, TeamCity
+- **AI/ML:** ML model evaluation, LLM/GenAI feature testing, PyTorch, ONNX, GitHub Copilot, Claude Code
+- **Leadership:** framework architecture, quality strategy, hiring, mentoring, Agile/Scrum
 
 ## Professional Experience
 
 ### **Velliv**
 - **Role:** Senior Test Automation Engineer
-- **Project:** Automation framework for the insurance company's external partner integrations, supporting the API migration project to a new technology stack.
+- **Dates:** Mar 2025 – Present
+- **Domain:** Insurance and pensions
+- **Projects:** A test framework for the company's external partner integrations during the API migration to a new technology stack, and a new desktop UI automation framework.
 
 ### Responsibilities:
 
-   #### Automation Framework Design
-   - Defined the requirements for the automation framework, designed the architecture and developed automation for API endpoints.
-
-   #### Stable Test Data
-   - Created stable and reusable test data solutions for highly complex endpoint schemas.
-
-   #### CI/CD Integration & Reliability
-   - Integrated the tests with CI/CD pipelines and kept them reliable across various environments.
-   - Worked closely with development and DevOps teams to align automation with the product architecture.
-
-   #### Automation Across the Company
-   - Led the implementation of automation within the company and wrote standards and documentation.
-   - Passed the knowledge and best practices on to other departments.
+   #### API Automation Framework
+   - Defined the requirements, designed the architecture of the partner API integration test framework and built it with a team of 3.
+   - Created stable, reusable test data for very complex endpoint schemas.
+   - Rewrote the SQL queries that gather test data: from 20 minutes to 30 seconds.
+   - Added the tests to the CI/CD pipelines and kept them reliable across environments.
+   - Worked closely with the development and DevOps teams to fit the automation to the product architecture.
 
    #### Desktop UI Automation
-   - Built a desktop UI automation framework in UFT Developer, with a tool that collects selectors automatically.
-   - The new UI framework made the UI tests up to 3 times faster in general, and up to 6 times faster for parts of the regression suite.
-   - Improved the stability of the existing UI test stack.
+   - Designed and built, on my own, a desktop UI automation framework from scratch in UFT Developer.
+   - The new framework made UI tests up to 3x faster overall and up to 6x faster in parts of the regression suite.
+   - Built a proof of concept that detects and collects desktop UI selectors automatically.
+   - Made the existing UI test stack more stable.
+
+   #### Automation Across the Company
+   - Led the rollout of automation in the company and wrote the standards and documentation.
+   - Shared the knowledge and good practices with other departments.
+   - Built a shared test reporting tool meant as the common base for all API and UI test repositories.
+
+   #### AI-Assisted Work
+   - Plan, write and review automation code with several GitHub Copilot agents working together.
 
 ### Tech Stack:
    - **Programming Languages:** C#, SQL
    - **Test Frameworks & Tools:** xUnit, UFT Developer
    - **Cloud:** AWS
-   - **Version Control:** GitHub
+   - **Version Control & CI/CD:** GitHub, CI/CD pipelines
+   - **AI Tools:** GitHub Copilot
+   - **API Testing:** Postman
    - **Development Environment:** Visual Studio Code
-   - **API Testing & Documentation:** Postman
    - **Project Management:** Jira
 
 ---
 
-### **MostlyAi**
-- **Role:** Senior Test Automation Engineer
-- **Project:** Developing tests for AI-powered synthetic data generation application.
+### **Mostly.ai**
+- **Role:** Senior Test Automation Engineer / Head of QA (via Superdevs)
+- **Dates:** Jan 2022 – Mar 2025
+- **Domain:** AI synthetic data platform
+- **Project:** Test automation and QA for an AI-powered synthetic data generation product.
 
 ### Responsibilities:
 
-   #### Creation of a QA Roadmap
-   - Defined and documented a strategic roadmap for Quality Assurance across the company.
-   - Outlined short-term and long-term goals, including milestones for improvement.
+   #### Automation Framework
+   - Designed and built the test automation framework, then led the QA engineers who developed it further.
+   - Reached 95% automation coverage of regression test cases across UI, API and the Python client.
+   - Wrote new automated tests across the UI, API and other test layers.
 
-   #### Refactoring Automation Solutions
-   - Refactored the current automation framework to improve robustness and maintainability.
-   - Identified and implemented best practices for sustainable automation.
+   #### AI/ML Testing
+   - Tested the AI models retrained on every new dataset, comparing weights and results between versions.
+   - Wrote scripts that gather and analyze data for testing the ML models.
+   - Prepared proofs of concept for UI, API and AI/ML testing.
 
-   #### Developing New Automation
-   - Created and executed new automated test scripts for improved coverage across UI, API, and other testing layers.
+   #### Contract and Security Testing
+   - Added contract tests with Pact.
+   - Ran security tests with OWASP ZAP and Kali Linux tools.
 
-   #### Daily Manual Testing & Pre-Release QA
-   - Conducted regular manual testing as part of daily routines.
-   - Ensured comprehensive QA processes were followed before each release.
+   #### QA Roadmap and Shift-Left
+   - Created the company's QA roadmap, with short- and long-term goals and milestones.
+   - Introduced a shift-left approach and worked with the development teams to test earlier.
 
-   #### Technical Interview Leadership
-   - Led and conducted technical interviews for potential QA hires.
-   - Assessed technical skills to ensure alignment with the team's goals and requirements.
+   #### Team Leadership and Hiring
+   - Hired every QA engineer on the team and led the technical interviews.
+   - Managed a team of 3 QA engineers: guidance, mentoring and direction.
 
-   #### Proof of Concept (PoC) Preparations
-   - Prepared PoCs using various approaches for UI, API, and advanced areas like AI/ML testing.
-   - Tested and evaluated innovative solutions to enhance QA processes.
-
-   #### Custom Script Creation for Data Gathering
-   - Developed custom scripts to gather and analyze data for testing ML models.
-   - Ensured data integrity and relevance to improve ML testing accuracy.
-
-   #### Collaboration with Customer Success Team
-   - Worked closely with Customer Success to track and troubleshoot issues reported by customers.
-   - Coordinated to find effective solutions and prevent similar issues.
-
-   #### Shift-Left Approach
-   - Promoted a shift-left strategy to catch issues early in the development lifecycle.
-   - Collaborated with development teams to integrate QA practices at earlier stages.
-
-   #### Team Oversight
-   - Oversaw a team of QA professionals, providing guidance, mentorship, and direction.
-   - Ensured alignment with the company’s QA roadmap and overall objectives.
+   #### Audits, Releases and Customer Issues
+   - Supported the ISO 27001 and SOC 2 audits.
+   - Did daily manual testing and ran the QA checks before each release.
+   - Worked with the Customer Success team to track down and fix issues reported by customers.
 
 ### Tech Stack:
-   - **Automation Tools:** TestCafe, Playwright
-   - **Containerization:** Kubernetes, Docker
-   - **Programming Languages:** JavaScript, TypeScript, Python
-   - **Version Control & CI/CD:** GitHub, GitHub CI
+   - **Automation Tools:** Playwright, TestCafe, Pytest, Pact
+   - **Programming Languages:** TypeScript, JavaScript, Python
+   - **Security:** OWASP ZAP, Kali Linux
+   - **Cloud & Containers:** Azure, GCP, Docker, Kubernetes, microservices
+   - **Data & Monitoring:** PostgreSQL, Grafana
+   - **Version Control & CI/CD:** GitHub, GitHub Actions
    - **Development Environment:** Visual Studio Code
-   - **API Testing & Documentation:** Postman
-   - **Project Management:** Jira, XRAY
+   - **API Testing:** Postman
+   - **Project Management:** Jira, Xray
 
 ---
 
-### **Jeppesen (A Boeing Company)**
-- **Role:** Senior Test Automation Engineer
-- **Project:** Testing plane management applications (Leasing, Maintenance).
+### **Jeppesen (a Boeing Company)**
+- **Role:** Senior Test Automation Engineer (contract)
+- **Dates:** Nov 2021 – Dec 2021
+- **Domain:** Aviation software
+- **Project:** Testing aircraft leasing and maintenance applications.
 
 ### Responsibilities:
 
+   #### Test Automation
+   - Started test automation in TestCafe.
+
    #### Manual Testing
-   - Conducted manual testing of newly created features to ensure functionality and quality.
-
-   #### Automation with TestCafe
-   - Initiated and managed test automation using TestCafe to improve testing efficiency.
-
-   #### Documentation Creation
-   - Created comprehensive documentation to support the team’s understanding and maintenance of test processes.
+   - Tested new features by hand.
 
    #### API Testing Training
-   - Trained the Scrum Master in API testing to facilitate faster and more efficient UAT execution.
-   - Reduced prep time for API-based UAT from 2 hours to 30 minutes by introducing Postman and streamlining workflows.
+   - Introduced Postman and trained the Scrum Master in API testing: UAT preparation went from 2 hours to 30 minutes.
+
+   #### Documentation
+   - Wrote documentation that helped the team understand and maintain the test processes.
 
 ### Tech Stack:
    - **Automation Tool:** TestCafe
    - **Programming Language:** JavaScript
    - **Version Control & CI/CD:** GitLab, GitLab CI
    - **Development Environment:** Visual Studio Code
-   - **API Testing & Documentation:** Postman
+   - **API Testing:** Postman
    - **Project Management:** Jira
 
 ---
 
 ### **Pegasystems**
 - **Role:** Senior Test Automation Engineer / Lead
-- **Project:** Test automation of corporate sites, covering 8 different sites, including the main company page, internal sites for employee management, community portals, and client training sites.
+- **Dates:** Mar 2020 – Nov 2021
+- **Domain:** CRM software
+- **Project:** Test automation of 6 corporate sites, including the main company page, internal sites for employee management, community portals and client training sites.
 
 ### Responsibilities:
 
-   #### Test Automation & Load Testing
-   - Automated testing processes for corporate sites to ensure consistency and reliability.
-   - Developed and executed load tests prior to releases to assess performance under high traffic.
+   #### Automation Framework
+   - Designed and built the automation framework for the corporate sites, then led the team developing it further.
 
-   #### QA Team Training
-   - Trained the QA team in new testing techniques and tools to enhance skill sets and efficiency.
+   #### Load and Accessibility Testing
+   - Designed and ran load tests and accessibility tests before releases.
 
-   #### Workflow Reorganization
-   - Reorganized QA workflows to improve productivity and streamline testing operations.
+   #### CI/CD Pipelines
+   - Built and maintained CI/CD pipelines in GitLab CI.
 
-   #### Tool Research & Implementation
-   - Researched and implemented new tools to enhance testing capabilities and streamline processes.
+   #### Team Leadership
+   - Managed a team of 6 international testers and organized their work.
+   - Led technical interviews for QA candidates.
 
-   #### Team Organization & Leadership
-   - Organized and coordinated work for QA teams to ensure alignment with project goals.
-   - Interviewed QA candidates for departmental roles, contributing to team growth and expertise.
-
-   #### Pipeline Management
-   - Created and maintained automated pipelines to support continuous integration and deployment.
-
-   #### Team Visibility & Cross-Department Collaboration
-   - Promoted team visibility and collaboration across the company to ensure QA efforts aligned with business objectives.
+   #### Training and Workflows
+   - Trained the QA team in new testing techniques and tools.
+   - Reorganized the QA workflows and introduced new tools.
+   - Made the QA team's work more visible across the company.
 
 ### Tech Stack:
-   - **Automation Tools:** TestCafe, Nightwatch
+   - **Automation Tools:** TestCafe, Nightwatch, WebdriverIO
    - **Programming Language:** JavaScript
    - **Version Control & CI/CD:** GitLab, GitLab CI
+   - **Performance & Monitoring:** JMeter, New Relic
+   - **Security:** Burp Suite
+   - **Cross-Browser Testing:** BrowserStack
    - **Development Environments:** Visual Studio Code, PhpStorm
-   - **Monitoring & Performance Testing:** New Relic, JMeter
-   - **API Testing & Documentation:** Postman
+   - **API Testing:** Postman
    - **Project Management:** Jira
 
 ---
 
 ### **Intive**
 - **Role:** Senior QA Engineer
-- **Project:** VOD applications for web, Android, and iOS platforms, covering 4 different brands.
+- **Dates:** Oct 2018 – Mar 2020
+- **Domain:** VOD apps for web and mobile
+- **Project:** VOD applications for web, Android and iOS, for 4 brands.
 
 ### Responsibilities:
 
    #### Application Testing
-   - Performed thorough testing for both mobile and web applications to ensure quality across platforms.
+   - Tested the mobile and web applications on all platforms.
 
-   #### QA Team Management
-   - Managed the QA team’s workload, setting priorities and aligning tasks with project timelines.
+   #### Test Automation
+   - Wrote automated tests in TypeScript/TestCafe for web and Python/Appium for mobile.
+   - Built automation solutions that fit the project's needs.
 
-   #### Automation Solutions Development
-   - Developed automation solutions tailored to the project’s needs, enhancing efficiency and accuracy.
+   #### Team Leadership
+   - Led a team of 5 testers: set priorities and planned the work against project timelines.
+   - Onboarded and trained new team members in the project's tools and processes.
 
-   #### Proof of Concept Creation & Client Negotiation
-   - Created and presented proofs of concept for potential solutions, collaborating with clients to finalize approaches.
+   #### Test Planning and Processes
+   - Prepared test plans and wrote test cases.
+   - Set up and improved the test processes.
 
-   #### Automation Scripting
-   - Wrote automation tests using TypeScript/TestCafe for web and Python/Appium for mobile applications.
-
-   #### New Team Member Training
-   - Introduced and trained new QA team members on project tools, processes, and testing methodologies.
-
-   #### Test Planning & Case Development
-   - Prepared detailed test plans and wrote comprehensive test cases to guide the testing process.
-
-   #### Test Process Creation
-   - Established and refined test processes to improve consistency and reliability in testing practices.
-
-   #### Knowledge Sharing
-   - Shared project knowledge within the QA team to maintain alignment and foster collaborative learning.
+   #### Proofs of Concept and Client Work
+   - Built proofs of concept and agreed on solutions with the client.
 
 ### Tech Stack:
-   - **Automation Tools:** TestCafe, Appium
+   - **Automation Tools:** TestCafe, Appium, Tosca
    - **Programming Languages:** TypeScript, Python
-   - **API Testing & Performance Tools:** Api Fortress, Postman, JMeter
-   - **Test Management:** Zephyr, Testrail
-   - **Project Management:** Jira
-   - **Development Environment:** Visual Studio Code
+   - **API & Performance Testing:** Postman, API Fortress, JMeter
+   - **Test Management:** TestRail, Zephyr
    - **CI/CD:** Jenkins
+   - **Development Environment:** Visual Studio Code
+   - **Project Management:** Jira
 
 ---
 
 ### **3Shape**
+- **Domain:** 3D scanners for dental and audio (medical devices)
 
-#### **Role:** Software Test Engineer
-- **Project:** Ensuring the quality of low-level client software and diagnostic tools for 16 types of scanners.
+#### **Role:** Software Test Leader
+- **Dates:** Dec 2017 – Sep 2018
 
 ### Responsibilities:
 
-   #### Software & Hardware Testing
-   - Conducted comprehensive software and hardware testing to validate functionality and performance.
+   #### Team Leadership
+   - Led testers across the TRIOS, LAB, AUDIO and X1 scanner departments.
 
-   #### Release Process Management
-   - Managed the release process, coordinating with relevant teams to ensure smooth deployments.
+   #### QA Processes
+   - Owned the QA processes for all scanner departments and kept improving them.
 
-   #### Automation Development
-   - Developed automation software to enhance testing efficiency and consistency.
+   #### Regulatory Audits
+   - Prepared the software for FDA and BSI audits from the testing side.
 
-   #### Production Support & Collaboration
-   - Supported the production team and collaborated closely with mechanical engineers and developers to address and resolve issues.
-
-   #### System Image Creation
-   - Created system images for consistency and streamlined deployment across various environments.
-
-   #### QA Department Growth
-   - Contributed to the expansion and development of the QA department, focusing on process improvements.
+   #### Recruitment and Training
+   - Ran recruitment and training for the QA team.
 
 ### Tech Stack:
-   - **Programming Languages:** C#, Delphi
-   - **Testing Types:** Test Automation, Manual Tests
+   - **Programming Language:** C#
    - **Test Frameworks & Tools:** TestStack White, SpecFlow
    - **CI/CD:** TeamCity
-   - **Test Documentation:** Test Plans
+   - **Testing Types:** Manual Tests, Test Automation
 
 ---
 
-#### **Role:** Software Test Leader
+#### **Role:** Software Test Engineer
+- **Dates:** May 2016 – Nov 2017
+- **Project:** Quality of the low-level client software and diagnostic tools for 16 types of scanners.
 
 ### Responsibilities:
 
-   #### Team Leadership & Cross-Department Coordination
-   - Led a team of testers across multiple departments (TRIOS, LAB, X1, AUDIO) to ensure consistent quality standards.
+   #### Software and Hardware Testing
+   - Tested the software and the scanner hardware.
 
-   #### Quality Assurance Management
-   - Oversaw the quality assurance processes for all scanner departments, ensuring high-quality software delivery.
+   #### Test Automation
+   - Developed desktop automation in C#.
 
-   #### QA Process Improvement
-   - Maintained and continuously improved QA processes, focusing on efficiency and effectiveness.
+   #### Releases and Production Support
+   - Managed the release process with the teams involved.
+   - Did root cause analysis of production problems.
+   - Worked closely with the production team, and with mechanical engineers and developers in Copenhagen.
 
-   #### Recruitment & Training
-   - Managed recruitment and training within the QA team, fostering skill development and alignment with company standards.
+   #### System Images
+   - Created system images so environments were set up the same way everywhere.
+
+   #### QA Department Growth
+   - Helped grow the QA department and improve its processes.
 
 ### Tech Stack:
-   - **Testing Types:** Manual Tests, Test Automation
-   - **Test Frameworks & Tools:** SpecFlow, TestStack White
+   - **Programming Languages:** C#, Delphi
+   - **Test Frameworks & Tools:** TestStack White, SpecFlow
    - **CI/CD:** TeamCity
-   - **Project Management:** Test Plans
+   - **Testing Types:** Manual Tests, Test Automation
 
 ---
 
 ### **Softbay**
-
-#### **Role:** Software Test Engineer
+- **Role:** Software Test Engineer
+- **Dates:** Mar 2014 – May 2016
+- **Domain:** Healthcare software
 
 #### **Project:** Hospital Registration System
-- **Description:** Developed a hospital registration system offered via subscription to medical clinics, designed for improved patient management.
+- **Description:** A hospital registration system offered to medical clinics as a subscription, for better patient management.
 
 ### Responsibilities:
-
-   #### Software Testing & Automation
-   - Conducted software testing, including both manual and automated tests.
-
-   #### Performance Testing & Requirement Analysis
-   - Performed performance testing and analyzed requirements to ensure system scalability and reliability.
-
-   #### Test Documentation
-   - Created and maintained comprehensive test documentation.
+   - Tested the software by hand and with automated tests.
+   - Ran performance tests and analyzed the requirements for scalability and reliability.
+   - Wrote and maintained the test documentation.
 
 ### Tech Stack:
-   - **Programming Languages:** Java
-   - **Automation Tools:** Selenium
+   - **Programming Language:** Java
+   - **Automation Tool:** Selenium
    - **Testing Types:** Manual Testing, Test Automation
    - **Project Management:** Jira
 
 ---
 
 #### **Project:** Medical Employee Management Portal (e-zdrowie)
-- **Description:** Enterprise portal for medical employee management, customized for hospitals in the Mazovian district as part of the "e-zdrowie" project. Worked as a subcontractor to tailor an existing software to hospital needs.
+- **Description:** A portal for managing medical employees, adapted for hospitals in the Mazovian district as part of the "e-zdrowie" project. We worked as a subcontractor, fitting existing software to the hospitals' needs.
 
 ### Responsibilities:
-
-   #### Pre-Purchase Audit & Documentation Review
-   - Participated in software audits before purchase and reviewed existing documentation, replenishing gaps.
-
-   #### Application Testing & Functionality Proposal
-   - Conducted application testing and proposed new functionalities for improved usability.
-
-   #### Implementation Coordination
-   - Coordinated implementation efforts within Mazovian district hospitals.
-
-   #### Basic Test Automation
-   - Established basic test automation processes for increased testing efficiency.
+   - Took part in software audits before the purchase, reviewed the existing documentation and filled its gaps.
+   - Tested the application and proposed new functions.
+   - Coordinated the rollout in Mazovian district hospitals.
+   - Set up basic test automation.
 
 ### Tech Stack:
-   - **Programming Languages:** Java
-   - **Automation Tools:** Selenium
+   - **Programming Language:** Java
+   - **Automation Tool:** Selenium
    - **Testing Types:** Manual Testing, Test Automation
 
 ---
 
 #### **Project:** Hospital Information System (HIS) Adjustment
-- **Description:** Adjusted an inherited HIS system with minimal documentation to improve UI and process flow, aligning it with hospital requirements.
+- **Description:** Adjusting an inherited HIS with very little documentation, to improve its UI and process flow for the hospitals' needs.
 
 ### Responsibilities:
-
-   #### Software Testing & Automation
-   - Conducted both manual and automated testing to ensure system functionality.
-
-   #### Requirement Analysis & Test Documentation
-   - Analyzed requirements and created test documentation, including a coverage matrix for structured testing.
-
-   #### Flow Analysis & Functional Suggestions
-   - Analyzed user flow and suggested new functionalities to better suit hospital needs.
+   - Tested the system by hand and with automated tests.
+   - Analyzed the requirements and wrote the test documentation, including a coverage matrix.
+   - Analyzed the user flows and proposed new functions that fit the hospitals better.
 
 ### Tech Stack:
-   - **Programming Languages:** Java
-   - **Automation Tools:** Selenium
+   - **Programming Language:** Java
+   - **Automation Tool:** Selenium
    - **Testing Types:** Manual Testing, Test Automation
    - **Project Management:** Jira
 
 ---
 
 #### **Project:** Cloud Storage System for Medical Documentation
-- **Description:** Developed a secure cloud storage system for medical documentation, building on an existing solution by finalizing documentation and adding new functionalities.
+- **Description:** A secure cloud storage system for medical documentation, built on an existing solution: we completed the documentation and added new functions.
+
+### Responsibilities:
+   - Wrote the technical and test documentation.
+   - Analyzed the requirements, tested by hand and added basic automation.
+   - Proposed new functions to improve the system and its security.
+
+### Tech Stack:
+   - **Programming Language:** Java
+   - **Automation Tool:** Selenium
+   - **Testing Types:** Manual Testing, Test Automation
+   - **Project Management:** Jira
+
+---
+
+## Project: Shootio
+- **Role:** Co-Creator and Technical Lead
+- **Dates:** Oct 2025 – Present
+- **What it is:** An AI app for sport shooters, released on [Google Play](https://play.google.com/store/apps/details?id=com.shootio.app). It finds and scores bullet holes on a photo of a target, and tracks training sessions, stats, weapons and ammo.
+- **Team:** Built with my wife alongside my full-time job. She leads UI/UX and many of the app features; I lead the tech stack, backend, AI model and test automation.
 
 ### Responsibilities:
 
-   #### Documentation Creation
-   - Created detailed technical and test documentation to support the system.
+   #### Architecture and Backend
+   - Chose the tech stack and built the serverless AWS backend, the environments and the GitHub Actions CI.
+   - Did the security hardening for the Google Play release.
 
-   #### Requirement Analysis & Test Coverage
-   - Analyzed requirements, conducted manual tests, and provided basic automation coverage.
+   #### Computer Vision Model
+   - Chose, trained and tuned a YOLOX model on about 8,000 labeled images that finds and scores bullet holes.
+   - The model runs on the phone as INT8 ONNX.
+   - Built a model evaluation setup with regression checks: about 95% precision and recall.
 
-   #### Functional Suggestions
-   - Proposed additional functionalities to enhance the system's capabilities and security.
+   #### Testing
+   - Wrote the test plan and built the automated unit and widget tests for the main screens, run in CI.
+
+   #### AI-Assisted Development
+   - Work with a Claude Code agent workflow we set up together: agents plan, implement and review each change.
 
 ### Tech Stack:
-   - **Programming Languages:** Java
-   - **Automation Tools:** Selenium
-   - **Testing Types:** Manual Testing, Test Automation
-   - **Project Management:** Jira
+   - **App:** Flutter, Dart
+   - **Backend:** TypeScript, AWS (Lambda, DynamoDB, S3, Cognito, Bedrock, EC2)
+   - **AI/ML:** Python, PyTorch, YOLOX, ONNX Runtime, Label Studio
+   - **CI/CD:** GitHub Actions
+   - **AI Tools:** Claude Code
+
+---
+
+## Education and Certificates
+- **West Pomeranian University of Technology, Szczecin** – BSc, Computer Science, specialty: Programming
+- **University of Szczecin** – Postgraduate studies, Human Resources Management
+- **Certificate:** ISTQB Certified Tester Foundation Level (CTFL)
+
+## Languages
+Polish – native · English – C1 · German – A2 · Spanish – A1
