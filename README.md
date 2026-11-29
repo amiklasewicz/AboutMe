@@ -56,7 +56,7 @@ I have tested AI/ML products since 2022 and use AI agents in my daily work. Thro
    #### API Automation Framework
    - Defined the requirements, designed the architecture of the partner API integration test framework and built it with a team of 3.
    - Created stable, reusable test data for very complex endpoint schemas.
-   - Rewrote the SQL queries that gather test data: from 20 minutes to 30 seconds.
+   - Optimized several slow SQL queries that gather test data, cutting some from 20 minutes to 30 seconds.
    - Added the tests to the CI/CD pipelines and kept them reliable across environments.
    - Worked closely with the development and DevOps teams to fit the automation to the product architecture.
 
