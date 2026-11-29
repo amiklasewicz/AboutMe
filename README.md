@@ -1,4 +1,4 @@
-# Artur Mikłasewicz – Test Automation Architect | Senior SDET | Quality Engineering Lead
+# Artur Mikłasewicz – Test Automation Architect | Senior SDET | QA Lead
 
 Jelenia Góra, Poland · Remote only, B2B contract
 [LinkedIn](https://www.linkedin.com/in/amiklasewicz/) · Articles on dev.to: [7 sins of modern QA](https://dev.to/amiklasewicz/7-sins-of-modern-qa-3a0k), [The end is near](https://dev.to/amiklasewicz/the-end-is-near-the-end-of-the-failed-project-again-2p5b), [Dear recruiter, dear candidate](https://dev.to/amiklasewicz/dear-recruiter-dear-candidate-4ldc)
@@ -29,7 +29,7 @@ This page is the full version of my CV, with more detail about each role and pro
 ---
 
 ## About Me
-I am a Quality Assurance (QA) engineer with over 12 years in test automation, automation architecture and team leadership, including three years as Head of QA.
+I am a test automation architect and Quality Assurance (QA) lead with over 12 years in test automation, automation architecture and team leadership, including three years as Head of QA.
 
 I have built test automation frameworks from scratch at several companies, for web, desktop, mobile and API applications in C#, TypeScript and Python, and they stayed in use for years. My work has helped teams reach 95% regression automation coverage, run UI tests up to 6x faster and cut test data retrieval from 20 minutes to 30 seconds.
 
@@ -61,8 +61,8 @@ I have tested AI/ML products since 2022 and use AI agents in my daily work. Thro
    - Worked closely with the development and DevOps teams to fit the automation to the product architecture.
 
    #### Desktop UI Automation
-   - Designed and built, on my own, a desktop UI automation framework from scratch in UFT Developer.
-   - The new framework made UI tests up to 3x faster overall and up to 6x faster in parts of the regression suite.
+   - Designed and built, on my own, a new desktop UI automation framework from scratch in UFT Developer, replacing the old UFT One framework.
+   - Compared with the old UFT One framework, UI tests run up to 3x faster overall and up to 6x faster in parts of the regression suite.
    - Built a proof of concept that detects and collects desktop UI selectors automatically.
    - Made the existing UI test stack more stable.
 
@@ -96,7 +96,7 @@ I have tested AI/ML products since 2022 and use AI agents in my daily work. Thro
 
    #### Automation Framework
    - Designed and built the test automation framework, then led the QA engineers who developed it further.
-   - Reached 95% automation coverage of regression test cases across UI, API and the Python client.
+   - Automated 95% of the identified regression test cases across UI, API and the Python client.
    - Wrote new automated tests across the UI, API and other test layers.
 
    #### AI/ML Testing
