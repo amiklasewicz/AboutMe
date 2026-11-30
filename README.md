@@ -48,7 +48,7 @@ I took Shootio, an app I built with my wife, from idea to a Google Play release,
 
 ### **Velliv**
 - **Role:** Senior Test Automation Engineer
-- **Dates:** Mar 2025 – Present
+- **Dates:** Feb 2025 – Present
 - **Domain:** Insurance and pensions
 - **Projects:** A test framework for the company's external partner integrations during the API migration to a new technology stack, and a new desktop UI automation framework.
 
@@ -89,7 +89,7 @@ I took Shootio, an app I built with my wife, from idea to a Google Play release,
 
 ### **Mostly.ai**
 - **Role:** Senior Test Automation Engineer, then QA Lead, then Head of QA (via Superdevs)
-- **Dates:** Jan 2022 – Mar 2025
+- **Dates:** Jan 2022 – Feb 2025
 - **Domain:** AI synthetic data platform
 - **Project:** Test automation and QA for an AI-powered synthetic data generation product.
 
