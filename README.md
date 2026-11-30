@@ -247,7 +247,7 @@ I took Shootio, an app I built with my wife, from idea to a Google Play release,
 - **Domain:** 3D scanners for dental and audio (medical devices)
 
 #### **Role:** Software Test Leader
-- **Dates:** Dec 2017 – Sep 2018
+- **Dates:** Sep 2017 – Sep 2018
 
 ### Responsibilities:
 
@@ -272,7 +272,7 @@ I took Shootio, an app I built with my wife, from idea to a Google Play release,
 ---
 
 #### **Role:** Software Test Engineer
-- **Dates:** May 2016 – Nov 2017
+- **Dates:** May 2016 – Sep 2017
 - **Project:** Quality of the low-level client software and diagnostic tools for 16 types of scanners.
 
 ### Responsibilities:
