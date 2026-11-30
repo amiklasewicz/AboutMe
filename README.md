@@ -29,7 +29,7 @@ This page is the full version of my CV, with more detail about each role and pro
 ---
 
 ## About Me
-I am a test automation architect and Quality Assurance (QA) lead with over 12 years in test automation, automation architecture and team leadership, including three years as Head of QA.
+I am a test automation architect and Quality Assurance (QA) lead with over 12 years in test automation, automation architecture and team leadership, including over a year as Head of QA.
 
 I take work from start to finish. I have designed and built test automation frameworks from scratch at several companies, for web, desktop, mobile and API applications in C#, TypeScript and Python, rolled them out and led the teams that developed them further at Mostly.ai and Pegasystems; they stayed in use for years. My work has helped teams reach 95% regression automation coverage and release several times a week instead of once a week, run UI tests up to 6x faster and cut test data retrieval from 20 minutes to 30 seconds.
 
@@ -88,7 +88,7 @@ I took Shootio, an app I built with my wife, from idea to a Google Play release,
 ---
 
 ### **Mostly.ai**
-- **Role:** Senior Test Automation Engineer / Head of QA (via Superdevs)
+- **Role:** Senior Test Automation Engineer, then QA Lead, then Head of QA (via Superdevs)
 - **Dates:** Jan 2022 – Mar 2025
 - **Domain:** AI synthetic data platform
 - **Project:** Test automation and QA for an AI-powered synthetic data generation product.
