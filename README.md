@@ -40,7 +40,8 @@ I have tested AI/ML products since 2022 and use AI agents in my daily work. Thro
 - **Automation:** Playwright, Pytest, xUnit, Selenium, TestCafe, UFT Developer, Appium, WebdriverIO, SpecFlow, Tosca
 - **API and quality:** REST, Pact, Postman, JMeter, OWASP ZAP, Burp Suite, accessibility, BDD, test data management, shift-left
 - **Cloud and CI/CD:** AWS, Azure, GCP, Docker, Kubernetes, GitHub Actions, GitLab CI, Jenkins, TeamCity
-- **AI/ML:** ML model evaluation, LLM/GenAI feature testing, PyTorch, ONNX, GitHub Copilot, Claude Code
+- **AI/ML:** ML model evaluation and regression benchmarking, LLM/GenAI feature testing, LLM integration (AWS Bedrock), computer vision (YOLOX), PyTorch, ONNX
+- **AI-assisted engineering:** agentic AI workflows (multi-agent planning, coding and code review), Claude Code, Cursor, GitHub Copilot, custom agent rules and skills
 - **Leadership:** framework architecture, quality strategy, hiring, mentoring, Agile/Scrum
 
 ## Professional Experience
@@ -101,7 +102,8 @@ I have tested AI/ML products since 2022 and use AI agents in my daily work. Thro
    - Wrote new automated tests across the UI, API and other test layers.
 
    #### AI/ML Testing
-   - Tested the AI models retrained on every new dataset, comparing weights and results between versions.
+   - Tested every fine-tuned model version, comparing weights and results with the previous versions.
+   - Built a results database with hundreds of runs per model version on the same data and settings, and trend charts showing whether the quality metrics improved or regressed between versions.
    - Wrote scripts that gather and analyze data for testing the ML models.
    - Prepared proofs of concept for UI, API and AI/ML testing.
 
@@ -388,16 +390,18 @@ I have tested AI/ML products since 2022 and use AI agents in my daily work. Thro
 
    #### Testing
    - Wrote the test plan and built the automated unit and widget tests for the main screens, run in CI.
+   - Tested the LLM-based AI coach chat (AWS Bedrock).
 
    #### AI-Assisted Development
-   - Work with a Claude Code agent workflow we set up together: agents plan, implement and review each change.
+   - Used Cursor for about half of the development time.
+   - Set up, together with my wife, a Claude Code agent workflow with custom rules and skills: agents plan, implement and review each change.
 
 ### Tech Stack:
    - **App:** Flutter, Dart
    - **Backend:** TypeScript, AWS (Lambda, DynamoDB, S3, Cognito, Bedrock, EC2)
    - **AI/ML:** Python, PyTorch, YOLOX, ONNX Runtime, Label Studio
    - **CI/CD:** GitHub Actions
-   - **AI Tools:** Claude Code
+   - **AI Tools:** Claude Code, Cursor
 
 ---
 
