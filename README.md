@@ -88,7 +88,7 @@ I took Shootio, an app I built with my wife, from idea to a Google Play release,
 ---
 
 ### **Mostly.ai**
-- **Role:** Senior Test Automation Engineer, then QA Lead, then Head of QA (via Superdevs)
+- **Role:** Senior Test Automation Engineer, then QA Lead, then Head of QA
 - **Dates:** Jan 2022 – Feb 2025
 - **Domain:** AI synthetic data platform
 - **Project:** Test automation and QA for an AI-powered synthetic data generation product.
