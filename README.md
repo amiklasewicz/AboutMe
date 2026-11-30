@@ -38,11 +38,11 @@ I took Shootio, an app I built with my wife, from idea to a Google Play release,
 ## Skills
 - **Languages:** C#, TypeScript, Python, JavaScript, SQL, Java, Dart
 - **Automation:** Playwright, Pytest, xUnit, Selenium, TestCafe, UFT Developer, Appium, WebdriverIO, SpecFlow, Tosca
-- **API and quality:** REST, Pact, Postman, JMeter, OWASP ZAP, Burp Suite, accessibility, BDD, test data management, shift-left
+- **Testing:** E2E, regression, API (REST, Postman), contract (Pact), performance (JMeter), security (OWASP ZAP, Burp Suite), accessibility, manual
 - **Cloud and CI/CD:** AWS, Azure, GCP, Docker, Kubernetes, GitHub Actions, GitLab CI, Jenkins, TeamCity
 - **AI/ML:** ML model evaluation and regression benchmarking, LLM/GenAI feature testing, LLM integration (AWS Bedrock), computer vision (YOLOX), PyTorch, ONNX
 - **AI-assisted engineering:** agentic AI workflows (multi-agent planning, coding and code review), Claude Code, Cursor, GitHub Copilot, custom agent rules and skills
-- **Leadership:** framework architecture, quality strategy, hiring, mentoring, Agile/Scrum
+- **Practices and leadership:** framework architecture, quality strategy, shift-left, BDD, test data management, hiring, mentoring, Agile/Scrum
 
 ## Professional Experience
 
